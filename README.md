@@ -17,7 +17,7 @@ When researchers polish papers with ChatGPT / Claude / DeepSeek, three silent fa
 2. **Flat robotic rhythm**: 4+ consecutive sentences end up nearly identical in length (low burstiness).
 3. **Silent rewrite drift**: models drop percentages (`72.7%`), p-values (`p < 0.01`), citation brackets (`[1]`, `\cite{...}`), shrink/bloat length, or drift between Chinese and English — while an LLM-only self-review still says *"Looks great!"*.
 
-`academic-deai-audit` extracts the deterministic sub-10ms audit layer from the [StyleFuse v2](https://stylefuse.top) 6-Agent closed-loop engine into an **offline, MIT-licensed CLI + Agent Skill** with **zero `pip install` dependencies** (even `.docx` XML parsing uses Python's built-in `zipfile` + `xml.etree.ElementTree`).
+`academic-deai-audit` extracts the deterministic sub-10ms audit layer from the [StyleFuse v2](https://stylefuse.top/#auditor (Free Zero-Login Online De-AI Auditor + 6-Agent Rewriter, ¥9.9 7-day sprint pass)) 6-Agent closed-loop engine into an **offline, MIT-licensed CLI + Agent Skill** with **zero `pip install` dependencies** (even `.docx` XML parsing uses Python's built-in `zipfile` + `xml.etree.ElementTree`).
 
 ---
 
